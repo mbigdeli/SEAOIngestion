@@ -1,0 +1,20 @@
+{
+  "releases": [
+    {
+      "ocid": "ocid-test-001",
+      "id": "rel-1",
+      "date": "2024-01-15T12:00:00Z",
+      "tender": {
+        "id": "t1",
+        "title": "Test tender",
+        "items": [
+          {
+            "id": "item-1",
+            "description": "C01 - Bâtiments",
+            "classification": { "scheme": "test", "id": "x", "description": "C01 - Bâtiments" }
+          }
+        ]
+      }
+    }
+  ]
+}

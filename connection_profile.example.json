@@ -1,0 +1,10 @@
+{
+  "profile_id": "example-dev",
+  "server": "your-server.database.windows.net",
+  "database": "YourDatabase",
+  "username": "your_login",
+  "driver": "ODBC Driver 18 for SQL Server",
+  "encrypt": true,
+  "trust_server_certificate": false,
+  "connection_timeout_sec": 30
+}

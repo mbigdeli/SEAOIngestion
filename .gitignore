@@ -1,0 +1,55 @@
+# --- Secrets & local machine config ---
+.env
+*.env
+!*.env.example
+secrets.env
+connection_profile.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.spec
+*.egg
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Cursor / local AI workspace (do not ship) ---
+.cursor/
+**/.cursor/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Not required to build or run the app ---
+/docs/
+/samples/
+/tools/
+
+# All nested READMEs except this repo root (keeps pyproject `readme = "README.md"`)
+**/README.md
+!/README.md
+
+# Old onboarding doc (referenced agent/docs workflow)
+START_HERE.md
+
+# Common agent instruction files
+AGENTS.md
+.github/copilot-instructions.md

@@ -1,0 +1,17 @@
+{
+  "releases": [
+    {
+      "ocid": "ocid-nonconstruction",
+      "id": "rel-1",
+      "tender": {
+        "id": "t1",
+        "items": [
+          {
+            "id": "item-1",
+            "description": "Some unrelated category"
+          }
+        ]
+      }
+    }
+  ]
+}
